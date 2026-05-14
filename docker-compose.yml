@@ -5,7 +5,7 @@ services:
       dockerfile: Dockerfile
     restart: unless-stopped
     networks:
-      - dokploy-network
+      - default
     labels:
       - traefik.enable=true
       - traefik.http.routers.relicforge085.rule=Host(`relicforge085.colmena.dev`)
@@ -19,5 +19,6 @@ services:
       retries: 3
 
 networks:
-  dokploy-network:
+  default:
+    name: dokploy-network
     external: true
