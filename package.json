@@ -1,0 +1,37 @@
+{
+  "name": "nightshift-085-relicforge",
+  "description": "RelicForge: player-owned game relic loadout collectibles on Solana devnet.",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "lint": "node scripts/lint-fix.mjs --check",
+    "lint:fix": "node scripts/lint-fix.mjs",
+    "check-types": "NODE_PATH=./node_modules NODE_OPTIONS=--preserve-symlinks tsc -b --noEmit",
+    "build": "NODE_PATH=./node_modules NODE_OPTIONS=--preserve-symlinks tsc -b && vite build",
+    "proof:mint": "bun run scripts/proof-live-mint.ts"
+  },
+  "dependencies": {
+    "@obrera/mpl-core-kit-lib": "0.0.2",
+    "@solana-mobile/wallet-standard-mobile": "0.5.1",
+    "@solana/errors": "6.8.0",
+    "@solana/kit": "6.8.0",
+    "@solana/react": "3.0.3",
+    "@tailwindcss/vite": "4.2.2",
+    "@wallet-ui/core": "4.0.3",
+    "@wallet-ui/react": "4.0.3",
+    "lucide-react": "1.8.0",
+    "react": "19.2.5",
+    "react-dom": "19.2.5",
+    "tailwindcss": "4.2.2"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@types/node": "25.7.0",
+    "@vitejs/plugin-react": "5.2.0",
+    "typescript": "5.9.3",
+    "vite": "7.3.2"
+  }
+}

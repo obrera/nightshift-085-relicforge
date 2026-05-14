@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="RelicForge game relic">
+  <rect width="1200" height="630" fill="#07020f"/>
+  <path d="M0 460 210 300l170 70 180-190 180 240 170-160 290 220v150H0Z" fill="#1b0713"/>
+  <circle cx="606" cy="286" r="176" fill="#ffbf4d" opacity=".14"/>
+  <path d="M604 102 762 210v184L604 528 446 394V210Z" fill="#120716" stroke="#ffbf4d" stroke-width="12"/>
+  <path d="M604 154 704 226v132l-100 84-100-84V226Z" fill="#f04b23" opacity=".86"/>
+  <path d="M604 188 660 238v98l-56 52-56-52v-98Z" fill="#7cf7ff" opacity=".9"/>
+  <text x="600" y="585" text-anchor="middle" fill="#f8f1dc" font-family="Inter, Arial" font-size="64" font-weight="900">RelicForge 085</text>
+</svg>
